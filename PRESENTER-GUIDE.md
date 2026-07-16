@@ -65,7 +65,7 @@ Wait for the script to print a line that starts with `Emitted scenario=tool trac
 
 ### 2. Open the dashboard (20 seconds)
 
-Open http://localhost:18888. Select **Traces**.
+Open http://localhost:18888. Open **Traces** directly. This demo uses Traces only; do not show Structured logs or Metrics.
 
 Say:
 
@@ -139,3 +139,4 @@ Do not claim that Sentinel or Defender is showing this specific trace on stage. 
 1. Run `scripts\reset-demo.ps1`.
 2. Confirm no `agentsec-aspire` container is running (`docker ps`).
 3. Optionally delete the `.venv` folder; the next `run-demo.ps1` will recreate it.
+

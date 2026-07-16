@@ -29,7 +29,7 @@ The script does not call a real language model. This is a deliberate choice: the
 ## Live sequence at a glance
 
 1. Start Docker Desktop and run `scripts\run-demo.ps1`.
-2. Open the Aspire dashboard at http://localhost:18888 and select **Traces**.
+2. Open the Aspire dashboard directly at http://localhost:18888/traces. This demo uses Traces only; ignore Structured logs and Metrics.
 3. Open the emitted trace and expand its spans.
 4. Show `gen_ai.provider.name`, `gen_ai.request.model`, `gen_ai.usage.input_tokens`, `gen_ai.tool.type`, and `gen_ai.tool.call.arguments`.
 5. Point out the shared `trace_id` and the sequence of agent -> chat -> tool spans.
@@ -45,3 +45,4 @@ The complete presenter script is in `PRESENTER-GUIDE.md`.
 - .NET Aspire dashboard as a standalone OTLP receiver: https://aspire.dev/dashboard/overview/
 - Aspire dashboard container image on Microsoft Container Registry: https://mcr.microsoft.com/en-us/artifact/mar/dotnet/aspire-dashboard
 - Microsoft Agent Framework 1.0 (context for GenAI instrumentation in .NET/Python agents): https://learn.microsoft.com/en-us/agent-framework/overview/
+
